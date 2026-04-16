@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "PreptoMeet - Meeting Prep AI",
+  "version": "1.0.0",
+  "description": "AI-powered meeting preparation that turns any context into a decision-ready briefing",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

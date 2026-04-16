@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PreptoMeet</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">PreptoMeet</span>
+      </div>
+    </header>
+    
+    <div class="api-key-section">
+      <input type="password" id="apiKeyInput" placeholder="Enter Gemini API Key" class="api-input">
+      <button class="save-key-btn" id="saveKeyBtn">Save</button>
+    </div>
+
+    <div class="mode-selector">
+        <button class="mode-btn active" data-mode="meeting">Meeting</button>
+        <button class="mode-btn" data-mode="interview">Interview</button>
+        <button class="mode-btn" data-mode="sales">Sales</button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="status-bar" id="statusBar">
+        <span class="status-dot"></span>
+        <span class="status-text">Ready</span>
+      </div>
+
+      <div class="briefing-section" id="briefingSection">
+        <div class="briefing-card who-card">
+          <h3>👤 WHO</h3>
+          <p id="whoContent">Click "Generate Brief" to analyze the current page.</p>
+        </div>
+
+        <div class="briefing-card intent-card">
+          <h3>🎯 INTENT</h3>
+          <p id="intentContent">-</p>
+        </div>
+
+        <div class="briefing-card priorities-card">
+          <h3>💎 PRIORITIES</h3>
+          <ul id="prioritiesContent">
+            <li>-</li>
+          </ul>
+        </div>
+
+        <div class="briefing-card risks-card">
+          <h3>⚠️ RISKS</h3>
+          <ul id="risksContent">
+            <li>-</li>
+          </ul>
+        </div>
+
+        <div class="briefing-card opportunities-card">
+          <h3>🚀 OPPORTUNITIES</h3>
+          <ul id="opportunitiesContent">
+            <li>-</li>
+          </ul>
+        </div>
+
+        <div class="briefing-card questions-card">
+          <h3>❓ LIKELY QUESTIONS</h3>
+          <ul id="questionsContent">
+            <li>-</li>
+          </ul>
+        </div>
+
+        <div class="briefing-card strategy-card">
+          <h3>🧠 STRATEGY</h3>
+          <p id="strategyContent">-</p>
+        </div>
+
+        <div class="briefing-card opener-card">
+          <h3>💬 SUGGESTED OPENER</h3>
+          <p id="openerContent">-</p>
+        </div>
+
+        <div class="briefing-card avoid-card">
+          <h3>🚫 DO NOT SAY</h3>
+          <ul id="avoidContent">
+            <li>-</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <button class="generate-btn" id="generateBtn">
+        <span class="btn-icon">⚡</span>
+        Generate Brief
+      </button>
+      <div class="quick-actions">
+        <button class="quick-btn" data-action="simple">Simplify</button>
+        <button class="quick-btn" data-action="aggressive">Aggressive</button>
+      </div>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
